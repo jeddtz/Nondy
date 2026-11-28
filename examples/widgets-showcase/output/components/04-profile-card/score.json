@@ -1,0 +1,137 @@
+{
+  "ssim": 0.9482,
+  "raw_pixel_ssim": 0.9056,
+  "mean_deltaE": 2.13,
+  "pct_pixels_deltaE_gt_5": 8.01,
+  "pct_pixels_deltaE_gt_15": 4.49,
+  "target_ssim": 0.95,
+  "passed": false,
+  "size": {
+    "w": 208,
+    "h": 299
+  },
+  "document_scroll_size": {
+    "w": 208,
+    "h": 299
+  },
+  "overflow": false,
+  "fonts_loaded": [],
+  "worst_regions": [
+    {
+      "box": {
+        "x": 18,
+        "y": 178,
+        "w": 152,
+        "h": 18
+      },
+      "mean_deltaE": 25.5,
+      "original_avg": "#707EA0",
+      "render_avg": "#5F70A0"
+    },
+    {
+      "box": {
+        "x": 19,
+        "y": 154,
+        "w": 83,
+        "h": 18
+      },
+      "mean_deltaE": 26.5,
+      "original_avg": "#989FB1",
+      "render_avg": "#A6ACC3"
+    },
+    {
+      "box": {
+        "x": 155,
+        "y": 205,
+        "w": 32,
+        "h": 24
+      },
+      "mean_deltaE": 29.1,
+      "original_avg": "#5C6C93",
+      "render_avg": "#6171A0"
+    },
+    {
+      "box": {
+        "x": 18,
+        "y": 205,
+        "w": 39,
+        "h": 23
+      },
+      "mean_deltaE": 31.5,
+      "original_avg": "#5F6A86",
+      "render_avg": "#636D8F"
+    },
+    {
+      "box": {
+        "x": 71,
+        "y": 259,
+        "w": 64,
+        "h": 10
+      },
+      "mean_deltaE": 27.3,
+      "original_avg": "#8D8D8D",
+      "render_avg": "#959595"
+    },
+    {
+      "box": {
+        "x": 87,
+        "y": 217,
+        "w": 39,
+        "h": 12
+      },
+      "mean_deltaE": 35.3,
+      "original_avg": "#637299",
+      "render_avg": "#6A79A8"
+    },
+    {
+      "box": {
+        "x": 87,
+        "y": 205,
+        "w": 39,
+        "h": 7
+      },
+      "mean_deltaE": 23.5,
+      "original_avg": "#60709D",
+      "render_avg": "#4D6198"
+    },
+    {
+      "box": {
+        "x": 106,
+        "y": 154,
+        "w": 4,
+        "h": 6
+      },
+      "mean_deltaE": 14.4,
+      "original_avg": "#776D81",
+      "render_avg": "#9E8A92"
+    }
+  ],
+  "iteration": 5,
+  "history": [
+    {
+      "iteration": 1,
+      "ssim": 0.859,
+      "mean_deltaE": 3.11
+    },
+    {
+      "iteration": 2,
+      "ssim": 0.9056,
+      "mean_deltaE": 2.13
+    },
+    {
+      "iteration": 3,
+      "ssim": 0.9482,
+      "mean_deltaE": 2.13
+    },
+    {
+      "iteration": 4,
+      "ssim": 0.9455,
+      "mean_deltaE": 2.14
+    },
+    {
+      "iteration": 5,
+      "ssim": 0.9482,
+      "mean_deltaE": 2.13
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "05",
+  "name": "Weather Forecast Card",
+  "box": {
+    "x": 450,
+    "y": 300,
+    "w": 229,
+    "h": 168
+  },
+  "context_offset": {
+    "x": 24,
+    "y": 24
+  },
+  "page_background": "#E9EAEE",
+  "shadow_hint": {
+    "top": {
+      "present": true,
+      "peak_deltaE": 28.3,
+      "extent_px": 24
+    },
+    "right": {
+      "present": false,
+      "peak_deltaE": 1.48,
+      "extent_px": 0
+    },
+    "bottom": {
+      "present": true,
+      "peak_deltaE": 90.08,
+      "extent_px": 24
+    },
+    "left": {
+      "present": true,
+      "peak_deltaE": 25.21,
+      "extent_px": 24
+    }
+  },
+  "shadow_trimmed_px": {
+    "top": 0,
+    "right": 2,
+    "bottom": 5,
+    "left": 0
+  }
+}

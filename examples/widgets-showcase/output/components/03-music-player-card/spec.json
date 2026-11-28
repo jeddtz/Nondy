@@ -1,0 +1,87 @@
+{
+  "name": "Music Player Card",
+  "description": "Dark Spotify mini player card with circular monochrome artist portrait, Spotify badge, shuffle, track/artist labels, and outline transport controls.",
+  "size": {
+    "w": 156,
+    "h": 147
+  },
+  "texts": [
+    "God is a Weapon",
+    "Falling in Reverse"
+  ],
+  "fonts": [
+    {
+      "role": "track title",
+      "sample_text": "God is a Weapon",
+      "family": "SF Pro Text / Inter",
+      "fallbacks": [
+        "-apple-system",
+        "Inter",
+        "sans-serif"
+      ],
+      "alternatives": [
+        "Inter",
+        "Circular Std"
+      ],
+      "confidence": "high",
+      "weight": 600,
+      "size_px": 10.5,
+      "line_height_px": 13,
+      "letter_spacing_px": -0.15,
+      "color": "#EEEEEE",
+      "google_fonts_url": "https://fonts.google.com/specimen/Inter"
+    },
+    {
+      "role": "artist subtitle",
+      "sample_text": "Falling in Reverse",
+      "family": "SF Pro Text / Inter",
+      "fallbacks": [
+        "-apple-system",
+        "Inter",
+        "sans-serif"
+      ],
+      "alternatives": [
+        "Inter"
+      ],
+      "confidence": "high",
+      "weight": 400,
+      "size_px": 8.4,
+      "line_height_px": 11,
+      "letter_spacing_px": 0,
+      "color": "#7E7E7E",
+      "google_fonts_url": "https://fonts.google.com/specimen/Inter"
+    }
+  ],
+  "colors": [
+    {
+      "role": "page background",
+      "hex": "#E9EAEE"
+    },
+    {
+      "role": "surface",
+      "hex": "#191919"
+    },
+    {
+      "role": "text primary",
+      "hex": "#EEEEEE"
+    },
+    {
+      "role": "text secondary",
+      "hex": "#7E7E7E"
+    },
+    {
+      "role": "icon stroke",
+      "hex": "#DCDCDC"
+    },
+    {
+      "role": "spotify accent",
+      "hex": "#1ED760"
+    }
+  ],
+  "radius_px": 23,
+  "shadow": "none",
+  "assets": [
+    "assets/artist-badge.png"
+  ],
+  "notes": "Artist photo + Spotify badge cropped losslessly from original.png."
+}

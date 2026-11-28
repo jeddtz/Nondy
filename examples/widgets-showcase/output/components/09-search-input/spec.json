@@ -1,0 +1,55 @@
+{
+  "name": "Search Input",
+  "description": "Clean white rounded search input bar with grey Search placeholder and right-aligned magnifier icon.",
+  "size": {
+    "w": 202,
+    "h": 53
+  },
+  "texts": [
+    "Search"
+  ],
+  "fonts": [
+    {
+      "role": "input placeholder",
+      "sample_text": "Search",
+      "family": "SF Pro Text / Inter",
+      "fallbacks": [
+        "-apple-system",
+        "Inter",
+        "sans-serif"
+      ],
+      "alternatives": [
+        "Inter"
+      ],
+      "confidence": "high",
+      "weight": 500,
+      "size_px": 15.8,
+      "line_height_px": 19,
+      "letter_spacing_px": -0.15,
+      "color": "#8C8C8C",
+      "google_fonts_url": "https://fonts.google.com/specimen/Inter"
+    }
+  ],
+  "colors": [
+    {
+      "role": "page background",
+      "hex": "#E9EAEE"
+    },
+    {
+      "role": "surface",
+      "hex": "#FCFCFC"
+    },
+    {
+      "role": "placeholder text",
+      "hex": "#8C8C8C"
+    },
+    {
+      "role": "search icon",
+      "hex": "#484848"
+    }
+  ],
+  "radius_px": 15,
+  "shadow": "0 2px 4px rgba(0,0,0,0.03)",
+  "assets": [],
+  "notes": ""
+}

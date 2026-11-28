@@ -1,0 +1,60 @@
+{
+  "ssim": 0.9499,
+  "raw_pixel_ssim": 0.8785,
+  "mean_deltaE": 1.15,
+  "pct_pixels_deltaE_gt_5": 5.37,
+  "pct_pixels_deltaE_gt_15": 0.86,
+  "target_ssim": 0.95,
+  "passed": false,
+  "size": {
+    "w": 92,
+    "h": 52
+  },
+  "document_scroll_size": {
+    "w": 92,
+    "h": 52
+  },
+  "overflow": false,
+  "fonts_loaded": [],
+  "worst_regions": [
+    {
+      "box": {
+        "x": 58,
+        "y": 20,
+        "w": 17,
+        "h": 10
+      },
+      "mean_deltaE": 10.0,
+      "original_avg": "#BBBBBB",
+      "render_avg": "#C0C0C0"
+    }
+  ],
+  "iteration": 5,
+  "history": [
+    {
+      "iteration": 1,
+      "ssim": 0.8614,
+      "mean_deltaE": 1.27
+    },
+    {
+      "iteration": 2,
+      "ssim": 0.8785,
+      "mean_deltaE": 1.15
+    },
+    {
+      "iteration": 3,
+      "ssim": 0.9499,
+      "mean_deltaE": 1.15
+    },
+    {
+      "iteration": 4,
+      "ssim": 0.9244,
+      "mean_deltaE": 1.26
+    },
+    {
+      "iteration": 5,
+      "ssim": 0.9499,
+      "mean_deltaE": 1.15
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+{
+  "id": "09",
+  "name": "Search Input",
+  "box": {
+    "x": 165,
+    "y": 626,
+    "w": 202,
+    "h": 53
+  },
+  "context_offset": {
+    "x": 24,
+    "y": 24
+  },
+  "page_background": "#E9EAEE",
+  "shadow_hint": {
+    "top": {
+      "present": true,
+      "peak_deltaE": 6.56,
+      "extent_px": 23
+    },
+    "right": {
+      "present": true,
+      "peak_deltaE": 6.08,
+      "extent_px": 24
+    },
+    "bottom": {
+      "present": true,
+      "peak_deltaE": 2.08,
+      "extent_px": 6
+    },
+    "left": {
+      "present": true,
+      "peak_deltaE": 7.26,
+      "extent_px": 4
+    }
+  },
+  "shadow_trimmed_px": {
+    "top": 0,
+    "right": 0,
+    "bottom": 2,
+    "left": 0
+  }
+}

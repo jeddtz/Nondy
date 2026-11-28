@@ -1,0 +1,87 @@
+{
+  "name": "Analog Clock",
+  "description": "Circular royal-blue analog clock widget with white/indigo outer bezel, 12 numerals, navy hour/minute hands, and coral second hand.",
+  "size": {
+    "w": 235,
+    "h": 235
+  },
+  "texts": [
+    "12",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9",
+    "10",
+    "11"
+  ],
+  "fonts": [
+    {
+      "role": "dial numerals",
+      "sample_text": "12 1 2 3 4 5 6 7 8 9 10 11",
+      "family": "SF Pro Display / Inter",
+      "fallbacks": [
+        "-apple-system",
+        "Inter",
+        "sans-serif"
+      ],
+      "alternatives": [
+        "Inter",
+        "DM Sans"
+      ],
+      "confidence": "medium",
+      "weight": 600,
+      "size_px": 13.2,
+      "line_height_px": 14,
+      "letter_spacing_px": 0,
+      "color": "#F2F7FF",
+      "google_fonts_url": "https://fonts.google.com/specimen/Inter"
+    }
+  ],
+  "colors": [
+    {
+      "role": "page background",
+      "hex": "#E9EAEE"
+    },
+    {
+      "role": "dial surface",
+      "hex": "#0247D3"
+    },
+    {
+      "role": "outer bezel fill",
+      "hex": "#ECF1FC"
+    },
+    {
+      "role": "outer bezel stroke",
+      "hex": "#5566B1"
+    },
+    {
+      "role": "numerals",
+      "hex": "#F2F7FF"
+    },
+    {
+      "role": "tick marks",
+      "hex": "#BBD8FF"
+    },
+    {
+      "role": "hour & minute hands",
+      "hex": "#1E368F"
+    },
+    {
+      "role": "second hand",
+      "hex": "#CF9696"
+    },
+    {
+      "role": "center cap",
+      "hex": "#DF7B63"
+    }
+  ],
+  "radius_px": 117,
+  "shadow": "none",
+  "assets": [],
+  "notes": "Outer bezel r=115.0 and inner dial r=108.0 measured directly from pixel bounds."
+}

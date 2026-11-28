@@ -1,0 +1,87 @@
+{
+  "samples": [],
+  "palette": {
+    "solid": [
+      {
+        "hex": "#191919",
+        "rgb": "rgb(25, 25, 25)",
+        "hsl": "hsl(0, 0%, 10%)",
+        "coverage_pct": 62.26,
+        "kind": "solid"
+      },
+      {
+        "hex": "#E8EAEE",
+        "rgb": "rgb(232, 234, 238)",
+        "hsl": "hsl(220, 15%, 92%)",
+        "coverage_pct": 1.67,
+        "kind": "solid",
+        "note": "same as page background (outside the component / corners)"
+      },
+      {
+        "hex": "#020203",
+        "rgb": "rgb(2, 2, 3)",
+        "hsl": "hsl(240, 20%, 1%)",
+        "coverage_pct": 0.45,
+        "kind": "solid"
+      }
+    ],
+    "details": [
+      {
+        "hex": "#636365",
+        "rgb": "rgb(99, 99, 101)",
+        "hsl": "hsl(240, 1%, 39%)",
+        "coverage_pct": 1.41,
+        "kind": "detail"
+      },
+      {
+        "hex": "#BCBCBE",
+        "rgb": "rgb(188, 188, 190)",
+        "hsl": "hsl(240, 2%, 74%)",
+        "coverage_pct": 1.17,
+        "kind": "detail"
+      },
+      {
+        "hex": "#7B7B7B",
+        "rgb": "rgb(123, 123, 123)",
+        "hsl": "hsl(0, 0%, 48%)",
+        "coverage_pct": 1.11,
+        "kind": "detail"
+      },
+      {
+        "hex": "#A3A3A3",
+        "rgb": "rgb(163, 163, 163)",
+        "hsl": "hsl(0, 0%, 64%)",
+        "coverage_pct": 1.06,
+        "kind": "detail"
+      },
+      {
+        "hex": "#383939",
+        "rgb": "rgb(56, 57, 57)",
+        "hsl": "hsl(180, 1%, 22%)",
+        "coverage_pct": 1.03,
+        "kind": "detail"
+      },
+      {
+        "hex": "#4E4E4F",
+        "rgb": "rgb(78, 78, 79)",
+        "hsl": "hsl(240, 1%, 31%)",
+        "coverage_pct": 0.8,
+        "kind": "detail"
+      },
+      {
+        "hex": "#909090",
+        "rgb": "rgb(144, 144, 144)",
+        "hsl": "hsl(0, 0%, 56%)",
+        "coverage_pct": 0.65,
+        "kind": "detail"
+      },
+      {
+        "hex": "#0B2010",
+        "rgb": "rgb(11, 32, 16)",
+        "hsl": "hsl(134, 49%, 8%)",
+        "coverage_pct": 0.32,
+        "kind": "detail"
+      }
+    ]
+  }
+}

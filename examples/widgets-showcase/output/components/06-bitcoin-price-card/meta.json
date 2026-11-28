@@ -1,0 +1,43 @@
+{
+  "id": "06",
+  "name": "Bitcoin Price Card",
+  "box": {
+    "x": 60,
+    "y": 465,
+    "w": 156,
+    "h": 132
+  },
+  "context_offset": {
+    "x": 24,
+    "y": 24
+  },
+  "page_background": "#E9EAEE",
+  "shadow_hint": {
+    "top": {
+      "present": true,
+      "peak_deltaE": 90.08,
+      "extent_px": 24
+    },
+    "right": {
+      "present": true,
+      "peak_deltaE": 69.1,
+      "extent_px": 24
+    },
+    "bottom": {
+      "present": false,
+      "peak_deltaE": 0.36,
+      "extent_px": 0
+    },
+    "left": {
+      "present": true,
+      "peak_deltaE": 88.9,
+      "extent_px": 3
+    }
+  },
+  "shadow_trimmed_px": {
+    "top": 0,
+    "right": 0,
+    "bottom": 0,
+    "left": 0
+  }
+}

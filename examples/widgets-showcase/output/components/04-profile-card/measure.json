@@ -1,0 +1,137 @@
+{
+  "component_size": {
+    "w": 208,
+    "h": 299
+  },
+  "surface": {
+    "rect_in_crop": {
+      "x": 2,
+      "y": 0,
+      "w": 206,
+      "h": 299
+    },
+    "color": {
+      "hex": "#93C7E1",
+      "rgb": "rgb(147, 199, 225)",
+      "hsl": "hsl(200, 57%, 73%)"
+    },
+    "solid_coverage": 0.126,
+    "is_solid": false,
+    "corner_radius": {
+      "top_left": {
+        "radius_px": 45,
+        "fit_error": 104.15
+      },
+      "top_right": {
+        "radius_px": 34,
+        "fit_error": 1.58
+      },
+      "bottom_left": {
+        "radius_px": 33,
+        "fit_error": 7.76
+      },
+      "bottom_right": {
+        "radius_px": 39,
+        "fit_error": 31.71
+      },
+      "uniform": false,
+      "is_pill_or_circle": false
+    },
+    "note": "surface is NOT a single solid colour (photo/gradient?) - sample gradients with colors.py --line or use the original pixels as an asset"
+  },
+  "outside_surface": {
+    "page_background": "#E9EAEE",
+    "margin_in_crop": {
+      "left": 2,
+      "top": 0,
+      "right": 0,
+      "bottom": 0
+    },
+    "shadow_hint": {
+      "top": {
+        "present": true,
+        "peak_deltaE": 5.95,
+        "extent_px": 24
+      },
+      "right": {
+        "present": true,
+        "peak_deltaE": 25.86,
+        "extent_px": 24
+      },
+      "bottom": {
+        "present": true,
+        "peak_deltaE": 1.74,
+        "extent_px": 7
+      },
+      "left": {
+        "present": true,
+        "peak_deltaE": 69.83,
+        "extent_px": 24
+      }
+    }
+  },
+  "foreground_threshold_deltaE": 14.0,
+  "element_join_px": 25,
+  "elements": [
+    {
+      "id": 1,
+      "box": {
+        "x": 3,
+        "y": 11,
+        "w": 205,
+        "h": 288
+      },
+      "center": {
+        "x": 105.5,
+        "y": 155.0
+      },
+      "ink_color": {
+        "hex": "#21346D",
+        "rgb": "rgb(33, 52, 109)",
+        "hsl": "hsl(225, 54%, 28%)"
+      },
+      "ink_pixels": 43226,
+      "glyph_count": 8,
+      "fill_ratio": 0.732,
+      "font_size_if_caps_or_digits": 400.0,
+      "font_size_if_lowercase_x_height_only": 543.4,
+      "font_size_if_ascender_to_descender": 300.0,
+      "offset_from_surface": {
+        "left": 1,
+        "top": 11,
+        "right": 0,
+        "bottom": 0
+      }
+    },
+    {
+      "id": 2,
+      "box": {
+        "x": 25,
+        "y": 3,
+        "w": 4,
+        "h": 1
+      },
+      "center": {
+        "x": 27.0,
+        "y": 3.5
+      },
+      "ink_color": {
+        "hex": "#C8E2EE",
+        "rgb": "rgb(200, 226, 238)",
+        "hsl": "hsl(199, 53%, 86%)"
+      },
+      "ink_pixels": 4,
+      "glyph_count": 1,
+      "fill_ratio": 1.0,
+      "font_size_if_caps_or_digits": 1.4,
+      "font_size_if_lowercase_x_height_only": 1.9,
+      "font_size_if_ascender_to_descender": 1.0,
+      "offset_from_surface": {
+        "left": 23,
+        "top": 3,
+        "right": 179,
+        "bottom": 295
+      }
+    }
+  ]
+}

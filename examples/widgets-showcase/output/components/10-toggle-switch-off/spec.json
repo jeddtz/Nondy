@@ -1,0 +1,55 @@
+{
+  "name": "Toggle Switch Off",
+  "description": "Pill toggle switch in Off state with light-grey track, left white circular thumb, and Off label.",
+  "size": {
+    "w": 92,
+    "h": 52
+  },
+  "texts": [
+    "Off"
+  ],
+  "fonts": [
+    {
+      "role": "state label",
+      "sample_text": "Off",
+      "family": "SF Pro Text / Inter",
+      "fallbacks": [
+        "-apple-system",
+        "Inter",
+        "sans-serif"
+      ],
+      "alternatives": [
+        "Inter"
+      ],
+      "confidence": "high",
+      "weight": 500,
+      "size_px": 11.6,
+      "line_height_px": 15,
+      "letter_spacing_px": 0,
+      "color": "#848484",
+      "google_fonts_url": "https://fonts.google.com/specimen/Inter"
+    }
+  ],
+  "colors": [
+    {
+      "role": "page background",
+      "hex": "#E9EAEE"
+    },
+    {
+      "role": "track off",
+      "hex": "#DBDBDB"
+    },
+    {
+      "role": "thumb",
+      "hex": "#FCFCFC"
+    },
+    {
+      "role": "label text",
+      "hex": "#848484"
+    }
+  ],
+  "radius_px": 26,
+  "shadow": "0 1px 2px rgba(0,0,0,0.04)",
+  "assets": [],
+  "notes": ""
+}

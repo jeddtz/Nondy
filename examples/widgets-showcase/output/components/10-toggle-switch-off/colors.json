@@ -1,0 +1,52 @@
+{
+  "samples": [],
+  "palette": {
+    "solid": [
+      {
+        "hex": "#DBDBDB",
+        "rgb": "rgb(219, 219, 219)",
+        "hsl": "hsl(0, 0%, 86%)",
+        "coverage_pct": 50.52,
+        "kind": "solid"
+      },
+      {
+        "hex": "#FCFCFC",
+        "rgb": "rgb(252, 252, 252)",
+        "hsl": "hsl(0, 0%, 99%)",
+        "coverage_pct": 24.79,
+        "kind": "solid"
+      },
+      {
+        "hex": "#E9EAEE",
+        "rgb": "rgb(233, 234, 238)",
+        "hsl": "hsl(228, 13%, 92%)",
+        "coverage_pct": 7.69,
+        "kind": "solid",
+        "note": "same as page background (outside the component / corners)"
+      }
+    ],
+    "details": [
+      {
+        "hex": "#9E9E9E",
+        "rgb": "rgb(158, 158, 158)",
+        "hsl": "hsl(0, 0%, 62%)",
+        "coverage_pct": 0.69,
+        "kind": "detail"
+      },
+      {
+        "hex": "#8A8A8A",
+        "rgb": "rgb(138, 138, 138)",
+        "hsl": "hsl(0, 0%, 54%)",
+        "coverage_pct": 0.67,
+        "kind": "detail"
+      },
+      {
+        "hex": "#B4B4B4",
+        "rgb": "rgb(180, 180, 180)",
+        "hsl": "hsl(0, 0%, 71%)",
+        "coverage_pct": 0.15,
+        "kind": "detail"
+      }
+    ]
+  }
+}

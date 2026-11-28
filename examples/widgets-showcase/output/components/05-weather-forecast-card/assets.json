@@ -1,0 +1,19 @@
+[
+  {
+    "file": "assets/card-glass-clean.png",
+    "box": {
+      "x": 0,
+      "y": 0,
+      "w": 229,
+      "h": 168
+    },
+    "shape": "rect",
+    "inpainted": [
+      "14,41,80,16",
+      "16,66,90,42",
+      "16,125,52,18",
+      "125,35,92,112"
+    ],
+    "reason": "Soft multi-glow glass surface clean plate"
+  }
+]

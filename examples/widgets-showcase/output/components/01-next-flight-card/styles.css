@@ -1,0 +1,49 @@
+/* nondy · Next Flight Card · exact replica (254x227) */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap");
+
+.nd-01-next-flight-card {
+  position: relative;
+  box-sizing: border-box;
+  width: 254px;
+  height: 227px;
+  background: #E9EAEE;
+  font-family: -apple-system, BlinkMacSystemFont, "Inter", "SF Pro Display", "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: geometricPrecision;
+  overflow: hidden;
+  user-select: none;
+}
+.nd-01-next-flight-card *, .nd-01-next-flight-card *::before, .nd-01-next-flight-card *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+.nd-01-next-flight-card__surface {
+  position: absolute; left: 0; top: 0; width: 253px; height: 226px;
+  background: #FCFCFC; border-radius: 24px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.03);
+}
+.nd-01-next-flight-card__title {
+  position: absolute; left: 19px; top: 18px;
+  font-size: 13px; font-weight: 700; line-height: 16px; letter-spacing: -0.2px;
+  color: #0F0F0F; white-space: nowrap;
+}
+.nd-01-next-flight-card__from {
+  position: absolute; left: 19px; top: 41px;
+  font-size: 10.2px; font-weight: 500; line-height: 12px;
+  color: #8E8E8E; white-space: nowrap;
+}
+.nd-01-next-flight-card__to {
+  position: absolute; left: 189px; top: 41px;
+  font-size: 10.2px; font-weight: 500; line-height: 12px;
+  color: #8F8F8F; white-space: nowrap;
+}
+.nd-01-next-flight-card__line-l {
+  position: absolute; left: 58px; top: 47px; width: 45px; height: 1px; background: #D2D2D2;
+}
+.nd-01-next-flight-card__line-r {
+  position: absolute; left: 135px; top: 47px; width: 44px; height: 1px; background: #D2D2D2;
+}
+.nd-01-next-flight-card__plane { position: absolute; left: 113px; top: 41px; }
+.nd-01-next-flight-card__dots { position: absolute; left: 0; top: 0; pointer-events: none; }

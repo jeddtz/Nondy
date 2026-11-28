@@ -1,0 +1,14 @@
+[
+  {
+    "file": "assets/artist-badge.png",
+    "box": {
+      "x": 10,
+      "y": 10,
+      "w": 49,
+      "h": 49
+    },
+    "shape": "rect",
+    "inpainted": [],
+    "reason": "Circular monochrome artist photo + green Spotify badge"
+  }
+]

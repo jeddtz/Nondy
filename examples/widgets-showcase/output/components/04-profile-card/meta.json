@@ -1,0 +1,43 @@
+{
+  "id": "04",
+  "name": "Profile Card",
+  "box": {
+    "x": 227,
+    "y": 299,
+    "w": 208,
+    "h": 299
+  },
+  "context_offset": {
+    "x": 24,
+    "y": 24
+  },
+  "page_background": "#E9EAEE",
+  "shadow_hint": {
+    "top": {
+      "present": true,
+      "peak_deltaE": 5.95,
+      "extent_px": 24
+    },
+    "right": {
+      "present": true,
+      "peak_deltaE": 25.86,
+      "extent_px": 24
+    },
+    "bottom": {
+      "present": true,
+      "peak_deltaE": 1.74,
+      "extent_px": 7
+    },
+    "left": {
+      "present": true,
+      "peak_deltaE": 69.83,
+      "extent_px": 24
+    }
+  },
+  "shadow_trimmed_px": {
+    "top": 7,
+    "right": 7,
+    "bottom": 9,
+    "left": 0
+  }
+}

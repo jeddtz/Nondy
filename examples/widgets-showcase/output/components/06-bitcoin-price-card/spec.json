@@ -1,0 +1,111 @@
+{
+  "name": "Bitcoin Price Card",
+  "description": "Dark crypto price widget showing Bitcoin coin mark, BTC / Bitcoin header, $ 113,760.40 USD quote, and green area sparkline.",
+  "size": {
+    "w": 156,
+    "h": 132
+  },
+  "texts": [
+    "BTC",
+    "Bitcoin",
+    "$ 113,760.40 USD"
+  ],
+  "fonts": [
+    {
+      "role": "ticker symbol",
+      "sample_text": "BTC",
+      "family": "SF Pro Text / Inter",
+      "fallbacks": [
+        "-apple-system",
+        "Inter",
+        "sans-serif"
+      ],
+      "alternatives": [
+        "Inter"
+      ],
+      "confidence": "high",
+      "weight": 700,
+      "size_px": 10.6,
+      "line_height_px": 13,
+      "letter_spacing_px": 0,
+      "color": "#F2F2F2",
+      "google_fonts_url": "https://fonts.google.com/specimen/Inter"
+    },
+    {
+      "role": "asset name",
+      "sample_text": "Bitcoin",
+      "family": "SF Pro Text / Inter",
+      "fallbacks": [
+        "-apple-system",
+        "Inter",
+        "sans-serif"
+      ],
+      "alternatives": [
+        "Inter"
+      ],
+      "confidence": "high",
+      "weight": 400,
+      "size_px": 8.3,
+      "line_height_px": 11,
+      "letter_spacing_px": 0,
+      "color": "#7F7F7F",
+      "google_fonts_url": "https://fonts.google.com/specimen/Inter"
+    },
+    {
+      "role": "price figure",
+      "sample_text": "$ 113,760.40 USD",
+      "family": "SF Pro Display / Inter",
+      "fallbacks": [
+        "-apple-system",
+        "Inter",
+        "sans-serif"
+      ],
+      "alternatives": [
+        "Inter"
+      ],
+      "confidence": "high",
+      "weight": 700,
+      "size_px": 12.6,
+      "line_height_px": 16,
+      "letter_spacing_px": -0.3,
+      "color": "#F6F6F6",
+      "google_fonts_url": "https://fonts.google.com/specimen/Inter"
+    }
+  ],
+  "colors": [
+    {
+      "role": "page background",
+      "hex": "#E9EAEE"
+    },
+    {
+      "role": "surface",
+      "hex": "#191919"
+    },
+    {
+      "role": "bitcoin orange",
+      "hex": "#F09930"
+    },
+    {
+      "role": "text primary",
+      "hex": "#F6F6F6"
+    },
+    {
+      "role": "text secondary",
+      "hex": "#7F7F7F"
+    },
+    {
+      "role": "chart line",
+      "hex": "#457D52"
+    },
+    {
+      "role": "chart fill top",
+      "hex": "#2E6B3B"
+    }
+  ],
+  "radius_px": 23,
+  "shadow": "none",
+  "assets": [
+    "assets/btc-logo.png"
+  ],
+  "notes": "Sparkline traced automatically across 67 x-positions via trace.py --curve."
+}

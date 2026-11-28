@@ -1,0 +1,42 @@
+{
+  "name": "Video Record Bar",
+  "description": "Dark bottom camera shutter bar with circular gallery thumbnail, white/red video record shutter button, and camera-flip circle button.",
+  "size": {
+    "w": 234,
+    "h": 56
+  },
+  "texts": [],
+  "fonts": [],
+  "colors": [
+    {
+      "role": "page background",
+      "hex": "#E9EAEE"
+    },
+    {
+      "role": "surface",
+      "hex": "#191919"
+    },
+    {
+      "role": "shutter outer ring",
+      "hex": "#FCFCFC"
+    },
+    {
+      "role": "record dot",
+      "hex": "#D8332F"
+    },
+    {
+      "role": "secondary button fill",
+      "hex": "#3A3A3A"
+    },
+    {
+      "role": "icon stroke",
+      "hex": "#EAEAEA"
+    }
+  ],
+  "radius_px": 17,
+  "shadow": "none",
+  "assets": [
+    "assets/user-avatar.png"
+  ],
+  "notes": "Circular user portrait extracted losslessly via extract_asset.py --shape circle."
+}

@@ -1,0 +1,43 @@
+{
+  "id": "10",
+  "name": "Toggle Switch Off",
+  "box": {
+    "x": 383,
+    "y": 626,
+    "w": 92,
+    "h": 52
+  },
+  "context_offset": {
+    "x": 24,
+    "y": 24
+  },
+  "page_background": "#E9EAEE",
+  "shadow_hint": {
+    "top": {
+      "present": true,
+      "peak_deltaE": 5.82,
+      "extent_px": 2
+    },
+    "right": {
+      "present": true,
+      "peak_deltaE": 95.82,
+      "extent_px": 24
+    },
+    "bottom": {
+      "present": false,
+      "peak_deltaE": 1.38,
+      "extent_px": 0
+    },
+    "left": {
+      "present": true,
+      "peak_deltaE": 7.11,
+      "extent_px": 24
+    }
+  },
+  "shadow_trimmed_px": {
+    "top": 0,
+    "right": 3,
+    "bottom": 1,
+    "left": 0
+  }
+}

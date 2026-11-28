@@ -1,0 +1,938 @@
+{
+  "source": "/Users/jed/Nondy/examples/widgets-showcase/input.jpg",
+  "page_background": {
+    "hex": "#E9EAEE",
+    "rgb": "rgb(233, 234, 238)",
+    "hsl": "hsl(228, 13%, 92%)"
+  },
+  "colors": [
+    {
+      "hex": "#E9EAEE",
+      "roles": [
+        "page background"
+      ],
+      "components": [
+        "Analog Clock",
+        "Bitcoin Price Card",
+        "Camera Controls Bar",
+        "Music Player Card",
+        "Next Flight Card",
+        "Profile Card",
+        "Search Input",
+        "Toggle Switch Off",
+        "Toggle Switch On",
+        "Video Record Bar",
+        "Weather Forecast Card"
+      ]
+    },
+    {
+      "hex": "#FCFCFC",
+      "roles": [
+        "CTA button background",
+        "shutter outer ring",
+        "surface",
+        "thumb"
+      ],
+      "components": [
+        "Next Flight Card",
+        "Profile Card",
+        "Search Input",
+        "Toggle Switch Off",
+        "Toggle Switch On",
+        "Video Record Bar"
+      ]
+    },
+    {
+      "hex": "#0F0F0F",
+      "roles": [
+        "text primary"
+      ],
+      "components": [
+        "Next Flight Card"
+      ]
+    },
+    {
+      "hex": "#8E8E8E",
+      "roles": [
+        "text secondary"
+      ],
+      "components": [
+        "Next Flight Card"
+      ]
+    },
+    {
+      "hex": "#D2D2D2",
+      "roles": [
+        "divider"
+      ],
+      "components": [
+        "Next Flight Card"
+      ]
+    },
+    {
+      "hex": "#514A9D",
+      "roles": [
+        "dot matrix active"
+      ],
+      "components": [
+        "Next Flight Card"
+      ]
+    },
+    {
+      "hex": "#E7E7EB",
+      "roles": [
+        "dot matrix inactive"
+      ],
+      "components": [
+        "Next Flight Card"
+      ]
+    },
+    {
+      "hex": "#0247D3",
+      "roles": [
+        "dial surface"
+      ],
+      "components": [
+        "Analog Clock"
+      ]
+    },
+    {
+      "hex": "#ECF1FC",
+      "roles": [
+        "outer bezel fill"
+      ],
+      "components": [
+        "Analog Clock"
+      ]
+    },
+    {
+      "hex": "#5566B1",
+      "roles": [
+        "outer bezel stroke"
+      ],
+      "components": [
+        "Analog Clock"
+      ]
+    },
+    {
+      "hex": "#F2F7FF",
+      "roles": [
+        "numerals"
+      ],
+      "components": [
+        "Analog Clock"
+      ]
+    },
+    {
+      "hex": "#BBD8FF",
+      "roles": [
+        "tick marks"
+      ],
+      "components": [
+        "Analog Clock"
+      ]
+    },
+    {
+      "hex": "#1E368F",
+      "roles": [
+        "hour & minute hands"
+      ],
+      "components": [
+        "Analog Clock"
+      ]
+    },
+    {
+      "hex": "#CF9696",
+      "roles": [
+        "second hand"
+      ],
+      "components": [
+        "Analog Clock"
+      ]
+    },
+    {
+      "hex": "#DF7B63",
+      "roles": [
+        "center cap"
+      ],
+      "components": [
+        "Analog Clock"
+      ]
+    },
+    {
+      "hex": "#191919",
+      "roles": [
+        "surface"
+      ],
+      "components": [
+        "Bitcoin Price Card",
+        "Camera Controls Bar",
+        "Music Player Card",
+        "Video Record Bar"
+      ]
+    },
+    {
+      "hex": "#EEEEEE",
+      "roles": [
+        "text primary"
+      ],
+      "components": [
+        "Music Player Card"
+      ]
+    },
+    {
+      "hex": "#7E7E7E",
+      "roles": [
+        "text secondary"
+      ],
+      "components": [
+        "Music Player Card"
+      ]
+    },
+    {
+      "hex": "#DCDCDC",
+      "roles": [
+        "icon stroke"
+      ],
+      "components": [
+        "Music Player Card"
+      ]
+    },
+    {
+      "hex": "#1ED760",
+      "roles": [
+        "spotify accent"
+      ],
+      "components": [
+        "Music Player Card"
+      ]
+    },
+    {
+      "hex": "#93C7E1",
+      "roles": [
+        "backdrop sky blue"
+      ],
+      "components": [
+        "Profile Card"
+      ]
+    },
+    {
+      "hex": "#2C4B9C",
+      "roles": [
+        "blazer royal blue"
+      ],
+      "components": [
+        "Profile Card"
+      ]
+    },
+    {
+      "hex": "#162868",
+      "roles": [
+        "bottom scrim"
+      ],
+      "components": [
+        "Profile Card"
+      ]
+    },
+    {
+      "hex": "#FFFFFF",
+      "roles": [
+        "text primary"
+      ],
+      "components": [
+        "Profile Card"
+      ]
+    },
+    {
+      "hex": "#CBD6EC",
+      "roles": [
+        "text secondary"
+      ],
+      "components": [
+        "Profile Card"
+      ]
+    },
+    {
+      "hex": "#121212",
+      "roles": [
+        "CTA button text"
+      ],
+      "components": [
+        "Profile Card"
+      ]
+    },
+    {
+      "hex": "#F1FBF8",
+      "roles": [
+        "glass highlight"
+      ],
+      "components": [
+        "Weather Forecast Card"
+      ]
+    },
+    {
+      "hex": "#C5ECFE",
+      "roles": [
+        "sky radial glow"
+      ],
+      "components": [
+        "Weather Forecast Card"
+      ]
+    },
+    {
+      "hex": "#162024",
+      "roles": [
+        "text primary"
+      ],
+      "components": [
+        "Weather Forecast Card"
+      ]
+    },
+    {
+      "hex": "#67716E",
+      "roles": [
+        "text secondary (low temp)"
+      ],
+      "components": [
+        "Weather Forecast Card"
+      ]
+    },
+    {
+      "hex": "#DDD28E",
+      "roles": [
+        "sun icon"
+      ],
+      "components": [
+        "Weather Forecast Card"
+      ]
+    },
+    {
+      "hex": "#62808E",
+      "roles": [
+        "rain cloud icon"
+      ],
+      "components": [
+        "Weather Forecast Card"
+      ]
+    },
+    {
+      "hex": "#F09930",
+      "roles": [
+        "bitcoin orange"
+      ],
+      "components": [
+        "Bitcoin Price Card"
+      ]
+    },
+    {
+      "hex": "#F6F6F6",
+      "roles": [
+        "text primary"
+      ],
+      "components": [
+        "Bitcoin Price Card"
+      ]
+    },
+    {
+      "hex": "#7F7F7F",
+      "roles": [
+        "text secondary"
+      ],
+      "components": [
+        "Bitcoin Price Card"
+      ]
+    },
+    {
+      "hex": "#457D52",
+      "roles": [
+        "chart line"
+      ],
+      "components": [
+        "Bitcoin Price Card"
+      ]
+    },
+    {
+      "hex": "#2E6B3B",
+      "roles": [
+        "chart fill top"
+      ],
+      "components": [
+        "Bitcoin Price Card"
+      ]
+    },
+    {
+      "hex": "#FAFAFA",
+      "roles": [
+        "active icon"
+      ],
+      "components": [
+        "Camera Controls Bar"
+      ]
+    },
+    {
+      "hex": "#787878",
+      "roles": [
+        "muted icon"
+      ],
+      "components": [
+        "Camera Controls Bar"
+      ]
+    },
+    {
+      "hex": "#9E967E",
+      "roles": [
+        "HDR badge border & text"
+      ],
+      "components": [
+        "Camera Controls Bar"
+      ]
+    },
+    {
+      "hex": "#AD4A52",
+      "roles": [
+        "notification dot"
+      ],
+      "components": [
+        "Camera Controls Bar"
+      ]
+    },
+    {
+      "hex": "#D8332F",
+      "roles": [
+        "record dot"
+      ],
+      "components": [
+        "Video Record Bar"
+      ]
+    },
+    {
+      "hex": "#3A3A3A",
+      "roles": [
+        "secondary button fill"
+      ],
+      "components": [
+        "Video Record Bar"
+      ]
+    },
+    {
+      "hex": "#EAEAEA",
+      "roles": [
+        "icon stroke"
+      ],
+      "components": [
+        "Video Record Bar"
+      ]
+    },
+    {
+      "hex": "#8C8C8C",
+      "roles": [
+        "placeholder text"
+      ],
+      "components": [
+        "Search Input"
+      ]
+    },
+    {
+      "hex": "#484848",
+      "roles": [
+        "search icon"
+      ],
+      "components": [
+        "Search Input"
+      ]
+    },
+    {
+      "hex": "#DBDBDB",
+      "roles": [
+        "track off"
+      ],
+      "components": [
+        "Toggle Switch Off"
+      ]
+    },
+    {
+      "hex": "#848484",
+      "roles": [
+        "label text"
+      ],
+      "components": [
+        "Toggle Switch Off"
+      ]
+    },
+    {
+      "hex": "#0648CE",
+      "roles": [
+        "track gradient start"
+      ],
+      "components": [
+        "Toggle Switch On"
+      ]
+    },
+    {
+      "hex": "#3B73E6",
+      "roles": [
+        "track gradient end"
+      ],
+      "components": [
+        "Toggle Switch On"
+      ]
+    },
+    {
+      "hex": "#4A78D4",
+      "roles": [
+        "track rim border"
+      ],
+      "components": [
+        "Toggle Switch On"
+      ]
+    },
+    {
+      "hex": "#F4F8FF",
+      "roles": [
+        "label text"
+      ],
+      "components": [
+        "Toggle Switch On"
+      ]
+    }
+  ],
+  "typography": [
+    {
+      "family": "SF Pro Text / Inter",
+      "fallbacks": [
+        "-apple-system",
+        "Inter",
+        "Helvetica Neue",
+        "sans-serif"
+      ],
+      "weight": 700,
+      "size_px": 13,
+      "line_height_px": 16,
+      "letter_spacing_px": -0.2,
+      "confidence": "high",
+      "google_fonts_url": "https://fonts.google.com/specimen/Inter",
+      "roles": [
+        "card title"
+      ],
+      "components": [
+        "Next Flight Card"
+      ]
+    },
+    {
+      "family": "SF Pro Text / Inter",
+      "fallbacks": [
+        "-apple-system",
+        "Inter",
+        "sans-serif"
+      ],
+      "weight": 500,
+      "size_px": 10.2,
+      "line_height_px": 12,
+      "letter_spacing_px": 0,
+      "confidence": "high",
+      "google_fonts_url": "https://fonts.google.com/specimen/Inter",
+      "roles": [
+        "city label"
+      ],
+      "components": [
+        "Next Flight Card"
+      ]
+    },
+    {
+      "family": "Custom 5x7 Dot-Matrix Grid",
+      "fallbacks": [],
+      "weight": 400,
+      "size_px": 41,
+      "line_height_px": 49,
+      "letter_spacing_px": 8,
+      "confidence": "high",
+      "google_fonts_url": "",
+      "roles": [
+        "departure board"
+      ],
+      "components": [
+        "Next Flight Card"
+      ]
+    },
+    {
+      "family": "SF Pro Display / Inter",
+      "fallbacks": [
+        "-apple-system",
+        "Inter",
+        "sans-serif"
+      ],
+      "weight": 600,
+      "size_px": 13.2,
+      "line_height_px": 14,
+      "letter_spacing_px": 0,
+      "confidence": "medium",
+      "google_fonts_url": "https://fonts.google.com/specimen/Inter",
+      "roles": [
+        "dial numerals"
+      ],
+      "components": [
+        "Analog Clock"
+      ]
+    },
+    {
+      "family": "SF Pro Text / Inter",
+      "fallbacks": [
+        "-apple-system",
+        "Inter",
+        "sans-serif"
+      ],
+      "weight": 600,
+      "size_px": 10.5,
+      "line_height_px": 13,
+      "letter_spacing_px": -0.15,
+      "confidence": "high",
+      "google_fonts_url": "https://fonts.google.com/specimen/Inter",
+      "roles": [
+        "track title"
+      ],
+      "components": [
+        "Music Player Card"
+      ]
+    },
+    {
+      "family": "SF Pro Text / Inter",
+      "fallbacks": [
+        "-apple-system",
+        "Inter",
+        "sans-serif"
+      ],
+      "weight": 400,
+      "size_px": 8.4,
+      "line_height_px": 11,
+      "letter_spacing_px": 0,
+      "confidence": "high",
+      "google_fonts_url": "https://fonts.google.com/specimen/Inter",
+      "roles": [
+        "artist subtitle"
+      ],
+      "components": [
+        "Music Player Card"
+      ]
+    },
+    {
+      "family": "SF Pro Display / Inter",
+      "fallbacks": [
+        "-apple-system",
+        "Inter",
+        "sans-serif"
+      ],
+      "weight": 700,
+      "size_px": 13.8,
+      "line_height_px": 18,
+      "letter_spacing_px": -0.2,
+      "confidence": "high",
+      "google_fonts_url": "https://fonts.google.com/specimen/Inter",
+      "roles": [
+        "profile name"
+      ],
+      "components": [
+        "Profile Card"
+      ]
+    },
+    {
+      "family": "Apple SD Gothic Neo / Noto Sans KR",
+      "fallbacks": [
+        "Apple SD Gothic Neo",
+        "Noto Sans KR",
+        "sans-serif"
+      ],
+      "weight": 600,
+      "size_px": 7.4,
+      "line_height_px": 10.2,
+      "letter_spacing_px": -0.25,
+      "confidence": "high",
+      "google_fonts_url": "https://fonts.google.com/noto/specimen/Noto+Sans+KR",
+      "roles": [
+        "bio (Korean)"
+      ],
+      "components": [
+        "Profile Card"
+      ]
+    },
+    {
+      "family": "SF Pro Text / Inter",
+      "fallbacks": [
+        "-apple-system",
+        "Inter",
+        "sans-serif"
+      ],
+      "weight": 400,
+      "size_px": 7.6,
+      "line_height_px": 10,
+      "letter_spacing_px": 0,
+      "confidence": "high",
+      "google_fonts_url": "https://fonts.google.com/specimen/Inter",
+      "roles": [
+        "stat label"
+      ],
+      "components": [
+        "Profile Card"
+      ]
+    },
+    {
+      "family": "SF Pro Text / Inter",
+      "fallbacks": [
+        "-apple-system",
+        "Inter",
+        "sans-serif"
+      ],
+      "weight": 600,
+      "size_px": 8.5,
+      "line_height_px": 11,
+      "letter_spacing_px": 0,
+      "confidence": "high",
+      "google_fonts_url": "https://fonts.google.com/specimen/Inter",
+      "roles": [
+        "stat value"
+      ],
+      "components": [
+        "Profile Card"
+      ]
+    },
+    {
+      "family": "SF Pro Text / Inter",
+      "fallbacks": [
+        "-apple-system",
+        "Inter",
+        "sans-serif"
+      ],
+      "weight": 700,
+      "size_px": 10.2,
+      "line_height_px": 14,
+      "letter_spacing_px": -0.1,
+      "confidence": "high",
+      "google_fonts_url": "https://fonts.google.com/specimen/Inter",
+      "roles": [
+        "CTA button"
+      ],
+      "components": [
+        "Profile Card"
+      ]
+    },
+    {
+      "family": "SF Pro Display / Inter",
+      "fallbacks": [
+        "-apple-system",
+        "Inter",
+        "sans-serif"
+      ],
+      "weight": 500,
+      "size_px": 51,
+      "line_height_px": 52,
+      "letter_spacing_px": -1.0,
+      "confidence": "high",
+      "google_fonts_url": "https://fonts.google.com/specimen/Inter",
+      "roles": [
+        "current temperature"
+      ],
+      "components": [
+        "Weather Forecast Card"
+      ]
+    },
+    {
+      "family": "SF Pro Display / Inter",
+      "fallbacks": [
+        "-apple-system",
+        "Inter",
+        "sans-serif"
+      ],
+      "weight": 600,
+      "size_px": 15,
+      "line_height_px": 18,
+      "letter_spacing_px": -0.2,
+      "confidence": "high",
+      "google_fonts_url": "https://fonts.google.com/specimen/Inter",
+      "roles": [
+        "city name"
+      ],
+      "components": [
+        "Weather Forecast Card"
+      ]
+    },
+    {
+      "family": "SF Pro Text / Inter",
+      "fallbacks": [
+        "-apple-system",
+        "Inter",
+        "sans-serif"
+      ],
+      "weight": 600,
+      "size_px": 10.2,
+      "line_height_px": 13,
+      "letter_spacing_px": 0,
+      "confidence": "high",
+      "google_fonts_url": "https://fonts.google.com/specimen/Inter",
+      "roles": [
+        "condition label"
+      ],
+      "components": [
+        "Weather Forecast Card"
+      ]
+    },
+    {
+      "family": "SF Pro Text / Inter",
+      "fallbacks": [
+        "-apple-system",
+        "Inter",
+        "sans-serif"
+      ],
+      "weight": 600,
+      "size_px": 8.0,
+      "line_height_px": 10,
+      "letter_spacing_px": 0,
+      "confidence": "high",
+      "google_fonts_url": "https://fonts.google.com/specimen/Inter",
+      "roles": [
+        "forecast row"
+      ],
+      "components": [
+        "Weather Forecast Card"
+      ]
+    },
+    {
+      "family": "SF Pro Text / Inter",
+      "fallbacks": [
+        "-apple-system",
+        "Inter",
+        "sans-serif"
+      ],
+      "weight": 700,
+      "size_px": 10.6,
+      "line_height_px": 13,
+      "letter_spacing_px": 0,
+      "confidence": "high",
+      "google_fonts_url": "https://fonts.google.com/specimen/Inter",
+      "roles": [
+        "ticker symbol"
+      ],
+      "components": [
+        "Bitcoin Price Card"
+      ]
+    },
+    {
+      "family": "SF Pro Text / Inter",
+      "fallbacks": [
+        "-apple-system",
+        "Inter",
+        "sans-serif"
+      ],
+      "weight": 400,
+      "size_px": 8.3,
+      "line_height_px": 11,
+      "letter_spacing_px": 0,
+      "confidence": "high",
+      "google_fonts_url": "https://fonts.google.com/specimen/Inter",
+      "roles": [
+        "asset name"
+      ],
+      "components": [
+        "Bitcoin Price Card"
+      ]
+    },
+    {
+      "family": "SF Pro Display / Inter",
+      "fallbacks": [
+        "-apple-system",
+        "Inter",
+        "sans-serif"
+      ],
+      "weight": 700,
+      "size_px": 12.6,
+      "line_height_px": 16,
+      "letter_spacing_px": -0.3,
+      "confidence": "high",
+      "google_fonts_url": "https://fonts.google.com/specimen/Inter",
+      "roles": [
+        "price figure"
+      ],
+      "components": [
+        "Bitcoin Price Card"
+      ]
+    },
+    {
+      "family": "SF Pro Text / Inter",
+      "fallbacks": [
+        "-apple-system",
+        "Inter",
+        "sans-serif"
+      ],
+      "weight": 700,
+      "size_px": 7.2,
+      "line_height_px": 10,
+      "letter_spacing_px": 0.2,
+      "confidence": "high",
+      "google_fonts_url": "https://fonts.google.com/specimen/Inter",
+      "roles": [
+        "HDR badge"
+      ],
+      "components": [
+        "Camera Controls Bar"
+      ]
+    },
+    {
+      "family": "SF Pro Text / Inter",
+      "fallbacks": [
+        "-apple-system",
+        "Inter",
+        "sans-serif"
+      ],
+      "weight": 500,
+      "size_px": 15.8,
+      "line_height_px": 19,
+      "letter_spacing_px": -0.15,
+      "confidence": "high",
+      "google_fonts_url": "https://fonts.google.com/specimen/Inter",
+      "roles": [
+        "input placeholder"
+      ],
+      "components": [
+        "Search Input"
+      ]
+    },
+    {
+      "family": "SF Pro Text / Inter",
+      "fallbacks": [
+        "-apple-system",
+        "Inter",
+        "sans-serif"
+      ],
+      "weight": 500,
+      "size_px": 11.6,
+      "line_height_px": 15,
+      "letter_spacing_px": 0,
+      "confidence": "high",
+      "google_fonts_url": "https://fonts.google.com/specimen/Inter",
+      "roles": [
+        "state label"
+      ],
+      "components": [
+        "Toggle Switch Off"
+      ]
+    },
+    {
+      "family": "SF Pro Text / Inter",
+      "fallbacks": [
+        "-apple-system",
+        "Inter",
+        "sans-serif"
+      ],
+      "weight": 600,
+      "size_px": 11.6,
+      "line_height_px": 15,
+      "letter_spacing_px": 0,
+      "confidence": "high",
+      "google_fonts_url": "https://fonts.google.com/specimen/Inter",
+      "roles": [
+        "state label"
+      ],
+      "components": [
+        "Toggle Switch On"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,43 @@
+/* nondy · Bitcoin Price Card · exact replica (156x132) */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap");
+
+.nd-06-bitcoin-price-card {
+  position: relative;
+  box-sizing: border-box;
+  width: 156px;
+  height: 132px;
+  background: #E9EAEE;
+  font-family: -apple-system, BlinkMacSystemFont, "Inter", "SF Pro Display", "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: geometricPrecision;
+  overflow: hidden;
+  user-select: none;
+}
+.nd-06-bitcoin-price-card *, .nd-06-bitcoin-price-card *::before, .nd-06-bitcoin-price-card *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+.nd-06-bitcoin-price-card__surface {
+  position: absolute; left: 0; top: 0; width: 153px; height: 130px;
+  background: #191919; border-radius: 21px;
+  box-shadow: 1px 2px 3px rgba(0,0,0,0.12);
+}
+.nd-06-bitcoin-price-card__logo {
+  position: absolute; left: 10px; top: 10px; width: 27px; height: 27px; border-radius: 50%;
+}
+.nd-06-bitcoin-price-card__sym {
+  position: absolute; left: 42px; top: 12px;
+  font-size: 10.6px; font-weight: 700; line-height: 13px; color: #F2F2F2;
+}
+.nd-06-bitcoin-price-card__sub {
+  position: absolute; left: 42px; top: 26px;
+  font-size: 8.3px; font-weight: 400; line-height: 11px; color: #7F7F7F;
+}
+.nd-06-bitcoin-price-card__price {
+  position: absolute; left: 11px; top: 43px;
+  font-size: 12.6px; font-weight: 700; line-height: 16px; letter-spacing: -0.3px;
+  color: #F6F6F6; white-space: nowrap;
+}
+.nd-06-bitcoin-price-card__chart { position: absolute; left: 10px; top: 70px; }

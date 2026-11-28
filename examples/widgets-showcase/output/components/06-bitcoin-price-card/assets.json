@@ -1,0 +1,14 @@
+[
+  {
+    "file": "assets/btc-logo.png",
+    "box": {
+      "x": 10,
+      "y": 10,
+      "w": 27,
+      "h": 27
+    },
+    "shape": "circle",
+    "inpainted": [],
+    "reason": "Bitcoin coin logo"
+  }
+]

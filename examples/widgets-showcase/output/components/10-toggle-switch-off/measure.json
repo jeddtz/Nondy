@@ -1,0 +1,107 @@
+{
+  "component_size": {
+    "w": 92,
+    "h": 52
+  },
+  "surface": {
+    "rect_in_crop": {
+      "x": 0,
+      "y": 0,
+      "w": 92,
+      "h": 52
+    },
+    "color": {
+      "hex": "#DBDBDB",
+      "rgb": "rgb(219, 219, 219)",
+      "hsl": "hsl(0, 0%, 86%)"
+    },
+    "solid_coverage": 0.645,
+    "is_solid": true,
+    "corner_radius": {
+      "top_left": {
+        "radius_px": 18,
+        "fit_error": 1.45
+      },
+      "top_right": {
+        "radius_px": 19,
+        "fit_error": 1.49
+      },
+      "bottom_left": {
+        "radius_px": 25,
+        "fit_error": 1.75
+      },
+      "bottom_right": {
+        "radius_px": 24,
+        "fit_error": 1.85
+      },
+      "uniform": false,
+      "is_pill_or_circle": false
+    },
+    "note": ""
+  },
+  "outside_surface": {
+    "page_background": "#E9EAEE",
+    "margin_in_crop": {
+      "left": 0,
+      "top": 0,
+      "right": 0,
+      "bottom": 0
+    },
+    "shadow_hint": {
+      "top": {
+        "present": true,
+        "peak_deltaE": 5.82,
+        "extent_px": 2
+      },
+      "right": {
+        "present": true,
+        "peak_deltaE": 95.82,
+        "extent_px": 24
+      },
+      "bottom": {
+        "present": false,
+        "peak_deltaE": 1.38,
+        "extent_px": 0
+      },
+      "left": {
+        "present": true,
+        "peak_deltaE": 7.11,
+        "extent_px": 24
+      }
+    }
+  },
+  "foreground_threshold_deltaE": 14.0,
+  "element_join_px": 4,
+  "elements": [
+    {
+      "id": 1,
+      "box": {
+        "x": 58,
+        "y": 20,
+        "w": 17,
+        "h": 10
+      },
+      "center": {
+        "x": 66.5,
+        "y": 25.0
+      },
+      "ink_color": {
+        "hex": "#888888",
+        "rgb": "rgb(136, 136, 136)",
+        "hsl": "hsl(0, 0%, 53%)"
+      },
+      "ink_pixels": 70,
+      "glyph_count": 3,
+      "fill_ratio": 0.412,
+      "font_size_if_caps_or_digits": 13.9,
+      "font_size_if_lowercase_x_height_only": 18.9,
+      "font_size_if_ascender_to_descender": 10.4,
+      "offset_from_surface": {
+        "left": 58,
+        "top": 20,
+        "right": 17,
+        "bottom": 22
+      }
+    }
+  ]
+}

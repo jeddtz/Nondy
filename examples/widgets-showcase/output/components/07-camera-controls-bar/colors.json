@@ -1,0 +1,87 @@
+{
+  "samples": [],
+  "palette": {
+    "solid": [
+      {
+        "hex": "#191919",
+        "rgb": "rgb(25, 25, 25)",
+        "hsl": "hsl(0, 0%, 10%)",
+        "coverage_pct": 64.63,
+        "kind": "solid"
+      },
+      {
+        "hex": "#E8EAED",
+        "rgb": "rgb(232, 234, 237)",
+        "hsl": "hsl(216, 12%, 92%)",
+        "coverage_pct": 0.84,
+        "kind": "solid",
+        "note": "same as page background (outside the component / corners)"
+      },
+      {
+        "hex": "#1E1F20",
+        "rgb": "rgb(30, 31, 32)",
+        "hsl": "hsl(210, 3%, 12%)",
+        "coverage_pct": 0.12,
+        "kind": "solid"
+      }
+    ],
+    "details": [
+      {
+        "hex": "#9A9B9D",
+        "rgb": "rgb(154, 155, 157)",
+        "hsl": "hsl(220, 2%, 61%)",
+        "coverage_pct": 2.48,
+        "kind": "detail"
+      },
+      {
+        "hex": "#484848",
+        "rgb": "rgb(72, 72, 72)",
+        "hsl": "hsl(0, 0%, 28%)",
+        "coverage_pct": 0.66,
+        "kind": "detail"
+      },
+      {
+        "hex": "#BCBDC1",
+        "rgb": "rgb(188, 189, 193)",
+        "hsl": "hsl(228, 4%, 75%)",
+        "coverage_pct": 0.45,
+        "kind": "detail"
+      },
+      {
+        "hex": "#595A5A",
+        "rgb": "rgb(89, 90, 90)",
+        "hsl": "hsl(180, 1%, 35%)",
+        "coverage_pct": 0.6,
+        "kind": "detail"
+      },
+      {
+        "hex": "#A4A08A",
+        "rgb": "rgb(164, 160, 138)",
+        "hsl": "hsl(51, 13%, 59%)",
+        "coverage_pct": 0.41,
+        "kind": "detail"
+      },
+      {
+        "hex": "#645C45",
+        "rgb": "rgb(100, 92, 69)",
+        "hsl": "hsl(45, 18%, 33%)",
+        "coverage_pct": 0.37,
+        "kind": "detail"
+      },
+      {
+        "hex": "#808080",
+        "rgb": "rgb(128, 128, 128)",
+        "hsl": "hsl(0, 0%, 50%)",
+        "coverage_pct": 0.36,
+        "kind": "detail"
+      },
+      {
+        "hex": "#918A74",
+        "rgb": "rgb(145, 138, 116)",
+        "hsl": "hsl(46, 12%, 51%)",
+        "coverage_pct": 0.38,
+        "kind": "detail"
+      }
+    ]
+  }
+}

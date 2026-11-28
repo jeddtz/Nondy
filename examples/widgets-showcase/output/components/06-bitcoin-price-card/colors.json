@@ -1,0 +1,115 @@
+{
+  "samples": [],
+  "palette": {
+    "solid": [
+      {
+        "hex": "#191919",
+        "rgb": "rgb(25, 25, 25)",
+        "hsl": "hsl(0, 0%, 10%)",
+        "coverage_pct": 48.65,
+        "kind": "solid"
+      },
+      {
+        "hex": "#1A221B",
+        "rgb": "rgb(26, 34, 27)",
+        "hsl": "hsl(128, 13%, 12%)",
+        "coverage_pct": 2.88,
+        "kind": "solid"
+      },
+      {
+        "hex": "#19271B",
+        "rgb": "rgb(25, 39, 27)",
+        "hsl": "hsl(129, 22%, 13%)",
+        "coverage_pct": 2.13,
+        "kind": "solid"
+      },
+      {
+        "hex": "#E9EAEE",
+        "rgb": "rgb(233, 234, 238)",
+        "hsl": "hsl(228, 13%, 92%)",
+        "coverage_pct": 1.99,
+        "kind": "solid",
+        "note": "same as page background (outside the component / corners)"
+      },
+      {
+        "hex": "#192C1A",
+        "rgb": "rgb(25, 44, 26)",
+        "hsl": "hsl(123, 28%, 14%)",
+        "coverage_pct": 1.51,
+        "kind": "solid"
+      },
+      {
+        "hex": "#17311B",
+        "rgb": "rgb(23, 49, 27)",
+        "hsl": "hsl(129, 36%, 14%)",
+        "coverage_pct": 0.67,
+        "kind": "solid"
+      },
+      {
+        "hex": "#1B181D",
+        "rgb": "rgb(27, 24, 29)",
+        "hsl": "hsl(276, 9%, 10%)",
+        "coverage_pct": 0.25,
+        "kind": "solid"
+      }
+    ],
+    "details": [
+      {
+        "hex": "#415745",
+        "rgb": "rgb(65, 87, 69)",
+        "hsl": "hsl(131, 14%, 30%)",
+        "coverage_pct": 1.21,
+        "kind": "detail"
+      },
+      {
+        "hex": "#626365",
+        "rgb": "rgb(98, 99, 101)",
+        "hsl": "hsl(220, 2%, 39%)",
+        "coverage_pct": 0.89,
+        "kind": "detail"
+      },
+      {
+        "hex": "#3F4040",
+        "rgb": "rgb(63, 64, 64)",
+        "hsl": "hsl(180, 1%, 25%)",
+        "coverage_pct": 0.55,
+        "kind": "detail"
+      },
+      {
+        "hex": "#F19524",
+        "rgb": "rgb(241, 149, 36)",
+        "hsl": "hsl(33, 88%, 54%)",
+        "coverage_pct": 0.54,
+        "kind": "detail"
+      },
+      {
+        "hex": "#7B7B7B",
+        "rgb": "rgb(123, 123, 123)",
+        "hsl": "hsl(0, 0%, 48%)",
+        "coverage_pct": 0.5,
+        "kind": "detail"
+      },
+      {
+        "hex": "#505152",
+        "rgb": "rgb(80, 81, 82)",
+        "hsl": "hsl(210, 1%, 32%)",
+        "coverage_pct": 0.38,
+        "kind": "detail"
+      },
+      {
+        "hex": "#9B9B9C",
+        "rgb": "rgb(155, 155, 156)",
+        "hsl": "hsl(240, 1%, 61%)",
+        "coverage_pct": 0.37,
+        "kind": "detail"
+      },
+      {
+        "hex": "#E6962F",
+        "rgb": "rgb(230, 150, 47)",
+        "hsl": "hsl(34, 79%, 54%)",
+        "coverage_pct": 0.36,
+        "kind": "detail"
+      }
+    ]
+  }
+}

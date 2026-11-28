@@ -1,0 +1,54 @@
+/* nondy · Weather Forecast Card · exact replica (229x168) */
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap");
+
+.nd-05-weather-forecast-card {
+  position: relative;
+  box-sizing: border-box;
+  width: 229px;
+  height: 168px;
+  background: #E9EAEE;
+  font-family: -apple-system, BlinkMacSystemFont, "Inter", "SF Pro Display", "SF Pro Text", "Helvetica Neue", Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: geometricPrecision;
+  overflow: hidden;
+  user-select: none;
+}
+.nd-05-weather-forecast-card *, .nd-05-weather-forecast-card *::before, .nd-05-weather-forecast-card *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+.nd-05-weather-forecast-card__bg {
+  position: absolute; left: 0; top: 0; width: 229px; height: 168px; display: block;
+}
+.nd-05-weather-forecast-card__svg { position: absolute; left: 0; top: 0; pointer-events: none; }
+.nd-05-weather-forecast-card__cond {
+  position: absolute; left: 30px; top: 41px;
+  font-size: 10.2px; font-weight: 600; line-height: 13px; color: #1E2A2F; white-space: nowrap;
+}
+.nd-05-weather-forecast-card__temp {
+  position: absolute; left: 16px; top: 61px;
+  font-size: 51px; font-weight: 500; line-height: 52px; letter-spacing: -1.0px;
+  color: #162024; white-space: nowrap;
+}
+.nd-05-weather-forecast-card__deg {
+  display: inline-block; width: 16px; color: transparent;
+}
+.nd-05-weather-forecast-card__city {
+  position: absolute; left: 16px; top: 122.5px;
+  font-size: 14.8px; font-weight: 600; line-height: 18px; letter-spacing: -0.2px;
+  color: #1A2428; white-space: nowrap;
+}
+.nd-05-weather-forecast-card__day {
+  position: absolute; left: 125px;
+  font-size: 8.0px; font-weight: 600; line-height: 10px; color: #2D3B40;
+}
+.nd-05-weather-forecast-card__hi {
+  position: absolute; left: 178px; width: 16px; text-align: right;
+  font-size: 7.8px; font-weight: 600; line-height: 10px; color: #2B3638;
+}
+.nd-05-weather-forecast-card__lo {
+  position: absolute; left: 199px; width: 14px; text-align: right;
+  font-size: 7.2px; font-weight: 500; line-height: 10px; color: #67716E;
+}

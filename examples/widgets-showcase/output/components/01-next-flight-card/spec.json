@@ -1,0 +1,108 @@
+{
+  "name": "Next Flight Card",
+  "description": "Flight widget showing route Minsk -> Bangkok and 3x6 5x7 dot-matrix departure board (MINSK / 20 AUG / 02:00).",
+  "size": {
+    "w": 254,
+    "h": 227
+  },
+  "texts": [
+    "Next flight",
+    "Minsk",
+    "Bangkok",
+    "MINSK",
+    "20 AUG",
+    "02:00"
+  ],
+  "fonts": [
+    {
+      "role": "card title",
+      "sample_text": "Next flight",
+      "family": "SF Pro Text / Inter",
+      "fallbacks": [
+        "-apple-system",
+        "Inter",
+        "Helvetica Neue",
+        "sans-serif"
+      ],
+      "alternatives": [
+        "Inter",
+        "Plus Jakarta Sans"
+      ],
+      "confidence": "high",
+      "weight": 700,
+      "size_px": 13,
+      "line_height_px": 16,
+      "letter_spacing_px": -0.2,
+      "color": "#0F0F0F",
+      "google_fonts_url": "https://fonts.google.com/specimen/Inter"
+    },
+    {
+      "role": "city label",
+      "sample_text": "Minsk / Bangkok",
+      "family": "SF Pro Text / Inter",
+      "fallbacks": [
+        "-apple-system",
+        "Inter",
+        "sans-serif"
+      ],
+      "alternatives": [
+        "Inter"
+      ],
+      "confidence": "high",
+      "weight": 500,
+      "size_px": 10.2,
+      "line_height_px": 12,
+      "letter_spacing_px": 0,
+      "color": "#8E8E8E",
+      "google_fonts_url": "https://fonts.google.com/specimen/Inter"
+    },
+    {
+      "role": "departure board",
+      "sample_text": "MINSK / 20 AUG / 02:00",
+      "family": "Custom 5x7 Dot-Matrix Grid",
+      "fallbacks": [],
+      "alternatives": [],
+      "confidence": "high",
+      "weight": 400,
+      "size_px": 41,
+      "line_height_px": 49,
+      "letter_spacing_px": 8,
+      "color": "#514A9D",
+      "google_fonts_url": ""
+    }
+  ],
+  "colors": [
+    {
+      "role": "page background",
+      "hex": "#E9EAEE"
+    },
+    {
+      "role": "surface",
+      "hex": "#FCFCFC"
+    },
+    {
+      "role": "text primary",
+      "hex": "#0F0F0F"
+    },
+    {
+      "role": "text secondary",
+      "hex": "#8E8E8E"
+    },
+    {
+      "role": "divider",
+      "hex": "#D2D2D2"
+    },
+    {
+      "role": "dot matrix active",
+      "hex": "#514A9D"
+    },
+    {
+      "role": "dot matrix inactive",
+      "hex": "#E7E7EB"
+    }
+  ],
+  "radius_px": 24,
+  "shadow": "0 2px 5px rgba(0,0,0,0.03)",
+  "assets": [],
+  "notes": "All 630 dot-matrix cells placed on measured 6.125px pitch grid."
+}

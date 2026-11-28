@@ -1,0 +1,14 @@
+[
+  {
+    "file": "assets/user-avatar.png",
+    "box": {
+      "x": 20,
+      "y": 10,
+      "w": 34,
+      "h": 34
+    },
+    "shape": "circle",
+    "inpainted": [],
+    "reason": "User portrait avatar"
+  }
+]

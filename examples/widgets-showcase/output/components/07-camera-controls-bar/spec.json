@@ -1,0 +1,63 @@
+{
+  "name": "Camera Controls Bar",
+  "description": "Compact dark camera mode toolbar with focus bracket, flash bolt, Live Photo target, warm-gold HDR badge, and settings icon with indicator dot.",
+  "size": {
+    "w": 230,
+    "h": 42
+  },
+  "texts": [
+    "HDR"
+  ],
+  "fonts": [
+    {
+      "role": "HDR badge",
+      "sample_text": "HDR",
+      "family": "SF Pro Text / Inter",
+      "fallbacks": [
+        "-apple-system",
+        "Inter",
+        "sans-serif"
+      ],
+      "alternatives": [
+        "Inter"
+      ],
+      "confidence": "high",
+      "weight": 700,
+      "size_px": 7.2,
+      "line_height_px": 10,
+      "letter_spacing_px": 0.2,
+      "color": "#AEA58B",
+      "google_fonts_url": "https://fonts.google.com/specimen/Inter"
+    }
+  ],
+  "colors": [
+    {
+      "role": "page background",
+      "hex": "#E9EAEE"
+    },
+    {
+      "role": "surface",
+      "hex": "#191919"
+    },
+    {
+      "role": "active icon",
+      "hex": "#FAFAFA"
+    },
+    {
+      "role": "muted icon",
+      "hex": "#787878"
+    },
+    {
+      "role": "HDR badge border & text",
+      "hex": "#9E967E"
+    },
+    {
+      "role": "notification dot",
+      "hex": "#AD4A52"
+    }
+  ],
+  "radius_px": 12,
+  "shadow": "none",
+  "assets": [],
+  "notes": "All 5 camera toolbar controls measured at exact pixel positions from ruler.png."
+}

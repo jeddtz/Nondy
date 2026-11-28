@@ -1,0 +1,18 @@
+[
+  {
+    "file": "assets/bg-clean.png",
+    "box": {
+      "x": 0,
+      "y": 0,
+      "w": 208,
+      "h": 299
+    },
+    "shape": "rect",
+    "inpainted": [
+      "16,153,104,22",
+      "16,178,158,23",
+      "16,204,176,30"
+    ],
+    "reason": "Portrait photo clean plate"
+  }
+]

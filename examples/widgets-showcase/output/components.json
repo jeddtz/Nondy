@@ -1,0 +1,137 @@
+{
+  "source": "/Users/jed/Nondy/examples/widgets-showcase/input.jpg",
+  "size": [
+    736,
+    736
+  ],
+  "page_background": {
+    "hex": "#E9EAEE",
+    "rgb": "rgb(233, 234, 238)",
+    "hsl": "hsl(228, 13%, 92%)"
+  },
+  "page_background_uniform": true,
+  "threshold_deltaE": 2.78,
+  "components": [
+    {
+      "id": "01",
+      "name": "Next Flight Card",
+      "dir": "components/01-next-flight-card",
+      "box": [
+        121,
+        61,
+        254,
+        227
+      ]
+    },
+    {
+      "id": "02",
+      "name": "Analog Clock",
+      "dir": "components/02-analog-clock",
+      "box": [
+        386,
+        55,
+        235,
+        235
+      ]
+    },
+    {
+      "id": "03",
+      "name": "Music Player Card",
+      "dir": "components/03-music-player-card",
+      "box": [
+        60,
+        303,
+        156,
+        147
+      ]
+    },
+    {
+      "id": "04",
+      "name": "Profile Card",
+      "dir": "components/04-profile-card",
+      "box": [
+        227,
+        299,
+        208,
+        299
+      ]
+    },
+    {
+      "id": "05",
+      "name": "Weather Forecast Card",
+      "dir": "components/05-weather-forecast-card",
+      "box": [
+        450,
+        300,
+        229,
+        168
+      ]
+    },
+    {
+      "id": "06",
+      "name": "Bitcoin Price Card",
+      "dir": "components/06-bitcoin-price-card",
+      "box": [
+        60,
+        465,
+        156,
+        132
+      ]
+    },
+    {
+      "id": "07",
+      "name": "Camera Controls Bar",
+      "dir": "components/07-camera-controls-bar",
+      "box": [
+        450,
+        484,
+        230,
+        42
+      ]
+    },
+    {
+      "id": "08",
+      "name": "Video Record Bar",
+      "dir": "components/08-video-record-bar",
+      "box": [
+        446,
+        541,
+        234,
+        56
+      ]
+    },
+    {
+      "id": "09",
+      "name": "Search Input",
+      "dir": "components/09-search-input",
+      "box": [
+        165,
+        626,
+        202,
+        53
+      ]
+    },
+    {
+      "id": "10",
+      "name": "Toggle Switch Off",
+      "dir": "components/10-toggle-switch-off",
+      "box": [
+        383,
+        626,
+        92,
+        52
+      ]
+    },
+    {
+      "id": "11",
+      "name": "Toggle Switch On",
+      "dir": "components/11-toggle-switch-on",
+      "box": [
+        483,
+        621,
+        99,
+        64
+      ]
+    }
+  ]
+}

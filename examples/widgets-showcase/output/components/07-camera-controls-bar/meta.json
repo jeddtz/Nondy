@@ -1,0 +1,43 @@
+{
+  "id": "07",
+  "name": "Camera Controls Bar",
+  "box": {
+    "x": 450,
+    "y": 484,
+    "w": 230,
+    "h": 42
+  },
+  "context_offset": {
+    "x": 24,
+    "y": 24
+  },
+  "page_background": "#E9EAEE",
+  "shadow_hint": {
+    "top": {
+      "present": true,
+      "peak_deltaE": 90.08,
+      "extent_px": 24
+    },
+    "right": {
+      "present": false,
+      "peak_deltaE": 0.0,
+      "extent_px": 0
+    },
+    "bottom": {
+      "present": true,
+      "peak_deltaE": 88.58,
+      "extent_px": 24
+    },
+    "left": {
+      "present": true,
+      "peak_deltaE": 81.6,
+      "extent_px": 24
+    }
+  },
+  "shadow_trimmed_px": {
+    "top": 0,
+    "right": 0,
+    "bottom": 0,
+    "left": 0
+  }
+}

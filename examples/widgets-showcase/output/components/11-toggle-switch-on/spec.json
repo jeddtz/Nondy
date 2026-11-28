@@ -1,0 +1,63 @@
+{
+  "name": "Toggle Switch On",
+  "description": "Pill toggle switch in On state with blue horizontal gradient track, subtle outer blue rim, On label, and right white circular thumb.",
+  "size": {
+    "w": 99,
+    "h": 64
+  },
+  "texts": [
+    "On"
+  ],
+  "fonts": [
+    {
+      "role": "state label",
+      "sample_text": "On",
+      "family": "SF Pro Text / Inter",
+      "fallbacks": [
+        "-apple-system",
+        "Inter",
+        "sans-serif"
+      ],
+      "alternatives": [
+        "Inter"
+      ],
+      "confidence": "high",
+      "weight": 600,
+      "size_px": 11.6,
+      "line_height_px": 15,
+      "letter_spacing_px": 0,
+      "color": "#F4F8FF",
+      "google_fonts_url": "https://fonts.google.com/specimen/Inter"
+    }
+  ],
+  "colors": [
+    {
+      "role": "page background",
+      "hex": "#E9EAEE"
+    },
+    {
+      "role": "track gradient start",
+      "hex": "#0648CE"
+    },
+    {
+      "role": "track gradient end",
+      "hex": "#3B73E6"
+    },
+    {
+      "role": "track rim border",
+      "hex": "#4A78D4"
+    },
+    {
+      "role": "thumb",
+      "hex": "#FCFCFC"
+    },
+    {
+      "role": "label text",
+      "hex": "#F4F8FF"
+    }
+  ],
+  "radius_px": 26,
+  "shadow": "0 3px 6px rgba(18, 84, 216, 0.14)",
+  "assets": [],
+  "notes": ""
+}

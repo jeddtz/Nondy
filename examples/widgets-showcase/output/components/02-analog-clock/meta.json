@@ -1,0 +1,43 @@
+{
+  "id": "02",
+  "name": "Analog Clock",
+  "box": {
+    "x": 386,
+    "y": 55,
+    "w": 235,
+    "h": 235
+  },
+  "context_offset": {
+    "x": 24,
+    "y": 24
+  },
+  "page_background": "#E9EAEE",
+  "shadow_hint": {
+    "top": {
+      "present": true,
+      "peak_deltaE": 1.65,
+      "extent_px": 7
+    },
+    "right": {
+      "present": true,
+      "peak_deltaE": 1.86,
+      "extent_px": 3
+    },
+    "bottom": {
+      "present": true,
+      "peak_deltaE": 6.67,
+      "extent_px": 24
+    },
+    "left": {
+      "present": true,
+      "peak_deltaE": 7.33,
+      "extent_px": 24
+    }
+  },
+  "shadow_trimmed_px": {
+    "top": 1,
+    "right": 5,
+    "bottom": 2,
+    "left": 0
+  }
+}

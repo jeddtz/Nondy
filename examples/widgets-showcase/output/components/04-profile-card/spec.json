@@ -1,0 +1,163 @@
+{
+  "name": "Profile Card",
+  "description": "Creator profile card for Seo-yeon with portrait photo, verified badge, Korean bio, Liked/Followers/Projects counters, and Send Inquiry CTA.",
+  "size": {
+    "w": 208,
+    "h": 299
+  },
+  "texts": [
+    "Seo-yeon",
+    "논리와 감성의 경계에서 사용자 여정을 시각적 경험 으로 바꿉니다",
+    "Liked",
+    "10.2M",
+    "Followers",
+    "2.8M",
+    "Projects",
+    "250",
+    "Send Inquiry"
+  ],
+  "fonts": [
+    {
+      "role": "profile name",
+      "sample_text": "Seo-yeon",
+      "family": "SF Pro Display / Inter",
+      "fallbacks": [
+        "-apple-system",
+        "Inter",
+        "sans-serif"
+      ],
+      "alternatives": [
+        "Pretendard",
+        "Inter"
+      ],
+      "confidence": "high",
+      "weight": 700,
+      "size_px": 13.8,
+      "line_height_px": 18,
+      "letter_spacing_px": -0.2,
+      "color": "#FFFFFF",
+      "google_fonts_url": "https://fonts.google.com/specimen/Inter"
+    },
+    {
+      "role": "bio (Korean)",
+      "sample_text": "논리와 감성의 경계에서 사용자 여정을 시각적 경험으로 바꿉니다",
+      "family": "Apple SD Gothic Neo / Noto Sans KR",
+      "fallbacks": [
+        "Apple SD Gothic Neo",
+        "Noto Sans KR",
+        "sans-serif"
+      ],
+      "alternatives": [
+        "Pretendard",
+        "Noto Sans KR"
+      ],
+      "confidence": "high",
+      "weight": 600,
+      "size_px": 7.4,
+      "line_height_px": 10.2,
+      "letter_spacing_px": -0.25,
+      "color": "#E7EEF9",
+      "google_fonts_url": "https://fonts.google.com/noto/specimen/Noto+Sans+KR"
+    },
+    {
+      "role": "stat label",
+      "sample_text": "Liked / Followers / Projects",
+      "family": "SF Pro Text / Inter",
+      "fallbacks": [
+        "-apple-system",
+        "Inter",
+        "sans-serif"
+      ],
+      "alternatives": [
+        "Inter"
+      ],
+      "confidence": "high",
+      "weight": 400,
+      "size_px": 7.6,
+      "line_height_px": 10,
+      "letter_spacing_px": 0,
+      "color": "#CBD6EC",
+      "google_fonts_url": "https://fonts.google.com/specimen/Inter"
+    },
+    {
+      "role": "stat value",
+      "sample_text": "10.2M / 2.8M / 250",
+      "family": "SF Pro Text / Inter",
+      "fallbacks": [
+        "-apple-system",
+        "Inter",
+        "sans-serif"
+      ],
+      "alternatives": [
+        "Inter"
+      ],
+      "confidence": "high",
+      "weight": 600,
+      "size_px": 8.5,
+      "line_height_px": 11,
+      "letter_spacing_px": 0,
+      "color": "#F5F8FF",
+      "google_fonts_url": "https://fonts.google.com/specimen/Inter"
+    },
+    {
+      "role": "CTA button",
+      "sample_text": "Send Inquiry",
+      "family": "SF Pro Text / Inter",
+      "fallbacks": [
+        "-apple-system",
+        "Inter",
+        "sans-serif"
+      ],
+      "alternatives": [
+        "Inter"
+      ],
+      "confidence": "high",
+      "weight": 700,
+      "size_px": 10.2,
+      "line_height_px": 14,
+      "letter_spacing_px": -0.1,
+      "color": "#121212",
+      "google_fonts_url": "https://fonts.google.com/specimen/Inter"
+    }
+  ],
+  "colors": [
+    {
+      "role": "page background",
+      "hex": "#E9EAEE"
+    },
+    {
+      "role": "backdrop sky blue",
+      "hex": "#93C7E1"
+    },
+    {
+      "role": "blazer royal blue",
+      "hex": "#2C4B9C"
+    },
+    {
+      "role": "bottom scrim",
+      "hex": "#162868"
+    },
+    {
+      "role": "text primary",
+      "hex": "#FFFFFF"
+    },
+    {
+      "role": "text secondary",
+      "hex": "#CBD6EC"
+    },
+    {
+      "role": "CTA button background",
+      "hex": "#FCFCFC"
+    },
+    {
+      "role": "CTA button text",
+      "hex": "#121212"
+    }
+  ],
+  "radius_px": 25,
+  "shadow": "none",
+  "assets": [
+    "assets/bg-clean.png"
+  ],
+  "notes": "Portrait photo extracted via stroke-aware inpainting clean plate; Send Inquiry button placed at exact measured bounds (21,247,164x32)."
+}

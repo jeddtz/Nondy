@@ -1,0 +1,101 @@
+{
+  "samples": [],
+  "palette": {
+    "solid": [
+      {
+        "hex": "#0247D3",
+        "rgb": "rgb(2, 71, 211)",
+        "hsl": "hsl(220, 98%, 42%)",
+        "coverage_pct": 43.43,
+        "kind": "solid"
+      },
+      {
+        "hex": "#E9EAEE",
+        "rgb": "rgb(233, 234, 238)",
+        "hsl": "hsl(228, 13%, 92%)",
+        "coverage_pct": 18.52,
+        "kind": "solid",
+        "note": "same as page background (outside the component / corners)"
+      },
+      {
+        "hex": "#0347CC",
+        "rgb": "rgb(3, 71, 204)",
+        "hsl": "hsl(220, 97%, 41%)",
+        "coverage_pct": 0.61,
+        "kind": "solid"
+      },
+      {
+        "hex": "#0345D9",
+        "rgb": "rgb(3, 69, 217)",
+        "hsl": "hsl(221, 97%, 43%)",
+        "coverage_pct": 0.34,
+        "kind": "solid"
+      },
+      {
+        "hex": "#E7ECE8",
+        "rgb": "rgb(231, 236, 232)",
+        "hsl": "hsl(132, 12%, 92%)",
+        "coverage_pct": 0.22,
+        "kind": "solid"
+      }
+    ],
+    "details": [
+      {
+        "hex": "#0D41AB",
+        "rgb": "rgb(13, 65, 171)",
+        "hsl": "hsl(220, 86%, 36%)",
+        "coverage_pct": 1.76,
+        "kind": "detail"
+      },
+      {
+        "hex": "#0F3E9C",
+        "rgb": "rgb(15, 62, 156)",
+        "hsl": "hsl(220, 82%, 34%)",
+        "coverage_pct": 1.08,
+        "kind": "detail"
+      },
+      {
+        "hex": "#29377E",
+        "rgb": "rgb(41, 55, 126)",
+        "hsl": "hsl(230, 51%, 33%)",
+        "coverage_pct": 0.78,
+        "kind": "detail"
+      },
+      {
+        "hex": "#183A8E",
+        "rgb": "rgb(24, 58, 142)",
+        "hsl": "hsl(223, 71%, 33%)",
+        "coverage_pct": 0.59,
+        "kind": "detail"
+      },
+      {
+        "hex": "#6D6F8D",
+        "rgb": "rgb(109, 111, 141)",
+        "hsl": "hsl(236, 13%, 49%)",
+        "coverage_pct": 0.9,
+        "kind": "detail"
+      },
+      {
+        "hex": "#CCCFE9",
+        "rgb": "rgb(204, 207, 233)",
+        "hsl": "hsl(234, 40%, 86%)",
+        "coverage_pct": 0.73,
+        "kind": "detail"
+      },
+      {
+        "hex": "#A1A2C1",
+        "rgb": "rgb(161, 162, 193)",
+        "hsl": "hsl(238, 21%, 69%)",
+        "coverage_pct": 0.38,
+        "kind": "detail"
+      },
+      {
+        "hex": "#C3E0FF",
+        "rgb": "rgb(195, 224, 255)",
+        "hsl": "hsl(211, 100%, 88%)",
+        "coverage_pct": 0.31,
+        "kind": "detail"
+      }
+    ]
+  }
+}

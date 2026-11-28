@@ -1,0 +1,43 @@
+{
+  "id": "08",
+  "name": "Video Record Bar",
+  "box": {
+    "x": 446,
+    "y": 541,
+    "w": 234,
+    "h": 56
+  },
+  "context_offset": {
+    "x": 24,
+    "y": 24
+  },
+  "page_background": "#E9EAEE",
+  "shadow_hint": {
+    "top": {
+      "present": true,
+      "peak_deltaE": 89.8,
+      "extent_px": 24
+    },
+    "right": {
+      "present": false,
+      "peak_deltaE": 0.0,
+      "extent_px": 0
+    },
+    "bottom": {
+      "present": true,
+      "peak_deltaE": 1.51,
+      "extent_px": 21
+    },
+    "left": {
+      "present": true,
+      "peak_deltaE": 79.42,
+      "extent_px": 24
+    }
+  },
+  "shadow_trimmed_px": {
+    "top": 0,
+    "right": 0,
+    "bottom": 0,
+    "left": 0
+  }
+}

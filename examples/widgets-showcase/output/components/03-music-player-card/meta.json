@@ -1,0 +1,43 @@
+{
+  "id": "03",
+  "name": "Music Player Card",
+  "box": {
+    "x": 60,
+    "y": 303,
+    "w": 156,
+    "h": 147
+  },
+  "context_offset": {
+    "x": 24,
+    "y": 24
+  },
+  "page_background": "#E9EAEE",
+  "shadow_hint": {
+    "top": {
+      "present": true,
+      "peak_deltaE": 32.19,
+      "extent_px": 24
+    },
+    "right": {
+      "present": true,
+      "peak_deltaE": 31.52,
+      "extent_px": 24
+    },
+    "bottom": {
+      "present": true,
+      "peak_deltaE": 90.08,
+      "extent_px": 24
+    },
+    "left": {
+      "present": true,
+      "peak_deltaE": 88.91,
+      "extent_px": 4
+    }
+  },
+  "shadow_trimmed_px": {
+    "top": 0,
+    "right": 0,
+    "bottom": 0,
+    "left": 0
+  }
+}
